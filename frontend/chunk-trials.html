@@ -42,6 +42,19 @@
         </form>
         <p id="acceptance-status" role="status"></p>
         <button id="export" type="button" disabled>下载试测回执</button>
+        <div id="receipt-list" aria-live="polite"></div>
+        <div id="receipt-detail" class="attempt-detail"></div>
+      </section>
+      <section aria-labelledby="continuation-title">
+        <h2 id="continuation-title">补取第二段</h2>
+        <form id="continuation">
+          <label>仅第一段已返回的完整复核 <select name="run" required></select></label>
+          <label>续办人 <input name="requester" maxlength="48" placeholder="当班值班员"></label>
+          <button type="submit">申请补取第二段</button>
+        </form>
+        <p id="continuation-status" role="status"></p>
+        <div id="continuation-list" aria-live="polite"></div>
+        <div id="continuation-detail" class="attempt-detail"></div>
       </section>
     </main>
     <script type="module" src="./chunk-trials/main.js"></script>

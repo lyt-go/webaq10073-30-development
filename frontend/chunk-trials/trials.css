@@ -12,3 +12,9 @@ button { background: #164d3b; color: white; cursor: pointer; }
 button:disabled { background: #52615d; cursor: default; }
 ul { margin: .5rem 0 0; }
 output { font-weight: 600; }
+.attempt-card { border-top: 1px solid #cadbd3; padding: .6rem 0; }
+.attempt-row { border-top: 1px dashed #dce6e0; margin: .35rem 0; padding: .35rem 0; }
+.attempt-row:first-child { border-top: 0; }
+.attempt-row button { margin-right: .35rem; }
+.attempt-detail:empty { display: none; }
+.attempt-detail { margin-top: .75rem; }
